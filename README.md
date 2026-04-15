@@ -1,0 +1,1 @@
+# stack-wordpress-headless-en-2026-acf-next-js-vs-rest-api-github
